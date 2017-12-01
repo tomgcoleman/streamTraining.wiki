@@ -19,5 +19,5 @@ Java 8 Streams
 <br>
 <br>challenge 1 : avoid changing
 <br>challenge 2 : text file with line continuation
-<br>challenge 3 : 
+<br>challenge 3 : do multiple things in one pass
 <br>
