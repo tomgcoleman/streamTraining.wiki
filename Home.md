@@ -1,22 +1,23 @@
 Java 8 Streams
-
-setup for local practice
-for loops and streams
-
-to stream
-filters
-api writing with streams
-reduce
-collect
-lazy
-first
-
-read text file to stream
-
-return nothing = change the data
-return something = do not change the data
-
-challenge 1 : avoid changing
-challenge 2 : text file with line continuation
-challenge 3 : 
-
+<br>
+<br>setup for local practice
+<br>for loops and streams
+<br>
+<br>to stream
+<br>map
+<br>filters
+<br>api writing with streams
+<br>reduce
+<br>collect
+<br>lazy
+<br>first
+<br>
+<br>read text file to stream
+<br>
+<br>return nothing = change the data
+<br>return something = do not change the data
+<br>
+<br>challenge 1 : avoid changing
+<br>challenge 2 : text file with line continuation
+<br>challenge 3 : 
+<br>
